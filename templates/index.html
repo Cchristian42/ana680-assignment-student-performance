@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Race/Ethnicity Predictor</title>
+</head>
+<body>
+  <h1>Predict Race/Ethnicity from Test Scores</h1>
+  <form action="/predict" method="post">
+    <label>Math score:</label>
+    <input type="number" name="math" min="0" max="100" required><br><br>
+    <label>Reading score:</label>
+    <input type="number" name="reading" min="0" max="100" required><br><br>
+    <label>Writing score:</label>
+    <input type="number" name="writing" min="0" max="100" required><br><br>
+    <button type="submit">Predict</button>
+  </form>
+  {% if prediction %}
+    <h2>{{ prediction }}</h2>
+  {% endif %}
+</body>
+</html>
